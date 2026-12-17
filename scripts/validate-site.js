@@ -45,7 +45,7 @@ try { new Function(siteScript); } catch (error) { fail(`site.js: sintaxe inváli
 
 const skills = fs.readFileSync(path.join(root, 'skills.html'), 'utf8');
 const levels = [...skills.matchAll(/class="skill-progress"[^>]+data-level="(\d+)"/g)];
-if (levels.length !== 17) fail(`skills.html: esperadas 17 habilidades, encontradas ${levels.length}`);
+if (levels.length !== 24) fail(`skills.html: esperadas 24 habilidades, encontradas ${levels.length}`);
 levels.forEach((match) => {
   const value = Number(match[1]);
   if (value < 0 || value > 100) fail(`skills.html: percentual fora do intervalo: ${value}`);

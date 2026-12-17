@@ -224,30 +224,6 @@
   text-align: center;
 }
 
-.carousel-indicators {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 12px;
-}
-
-.indicator {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: rgba(56, 189, 248, 0.3);
-  cursor: pointer;
-  transition: all 0.3s ease;
-  border: 1px solid rgba(56, 189, 248, 0.5);
-}
-
-.indicator.active {
-  background: var(--primary);
-  width: 24px;
-  border-radius: 4px;
-  border-color: var(--primary);
-}
-
 /* Filtros de Projetos */
 .filter-buttons {
   display: flex;
@@ -265,7 +241,7 @@
   color: var(--primary);
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
   font-size: 0.9rem;
 }
 
@@ -278,11 +254,6 @@
   background: var(--primary);
   color: var(--bg);
   border-color: var(--primary);
-}
-
-/* Animação de fade para filtros */
-#projetos-container .card {
-  transition: all 0.3s ease;
 }
 
 #projetos-container .card[hidden] {
@@ -324,25 +295,6 @@
 .filter-btn:focus-visible {
   outline: 3px solid var(--primary-light);
   outline-offset: 3px;
-}
-
-#projetos-container .card.hidden {
-  opacity: 0;
-  transform: scale(0.8);
-  visibility: hidden;
-  position: absolute;
-  pointer-events: none;
-  z-index: -1;
-}
-
-/* Garante que o grid mantenha proporção */
-#projetos-container .card:not(.hidden) {
-  opacity: 1;
-  transform: scale(1);
-  visibility: visible;
-  position: relative;
-  pointer-events: auto;
-  z-index: 1;
 }
 
 /* Container Queries para ajuste fino do conteúdo */

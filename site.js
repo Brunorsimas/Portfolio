@@ -18,36 +18,46 @@
 
   Site.initTypewriter = function () {
     const elements = Array.from(document.querySelectorAll('[data-typewriter-speed]'));
+    // Digita mesmo com prefers-reduced-motion: só revela texto, sem deslocamento na tela.
     if (!elements.length) return;
 
     const items = elements.map((element) => ({
       element,
       text: element.textContent.replace(/\s+/g, ' ').trim(),
       speed: Number(element.dataset.typewriterSpeed) || 40,
-      independent: element.hasAttribute('data-typewriter-independent')
+      independent: element.hasAttribute('data-typewriter-independent'),
+      visualText: document.createElement('span'),
+      ghostText: document.createElement('span')
     }));
 
-    items.forEach(({ element, text }) => {
+    // Texto "fantasma" transparente reserva o espaço final: evita layout shift (CLS)
+    // e mantém o bloco de texto pintado desde o início (LCP).
+    items.forEach(({ element, text, visualText, ghostText }) => {
       element.setAttribute('aria-label', text);
-      element.textContent = '';
+      visualText.setAttribute('aria-hidden', 'true');
+      visualText.className = 'typewriter-text';
+      ghostText.setAttribute('aria-hidden', 'true');
+      ghostText.className = 'typewriter-ghost';
+      ghostText.textContent = text;
+      element.replaceChildren(visualText, ghostText);
     });
 
     const typeItem = function (item, onComplete) {
-      const visualText = document.createElement('span');
+      const { visualText, ghostText } = item;
       let characterIndex = 0;
 
-      visualText.setAttribute('aria-hidden', 'true');
-      item.element.appendChild(visualText);
       item.element.classList.add('is-typing');
 
       const typeCharacter = function () {
         if (characterIndex < item.text.length) {
-          visualText.textContent += item.text.charAt(characterIndex);
           characterIndex += 1;
+          visualText.textContent = item.text.slice(0, characterIndex);
+          ghostText.textContent = item.text.slice(characterIndex);
           window.setTimeout(typeCharacter, item.speed);
           return;
         }
 
+        ghostText.remove();
         item.element.classList.remove('is-typing');
         item.element.classList.add('is-typed');
         if (onComplete) onComplete();

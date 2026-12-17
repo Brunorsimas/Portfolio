@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content="Portfólio profissional de Bruno Rafael, Analista de TI com experiência em suporte corporativo, infraestrutura, ERP, cloud (AWS e Azure), automação e soluções B2B.">
-  <meta name="keywords" content="Analista de TI, Suporte Técnico, Infraestrutura, ERP, AWS, Azure, Power Apps, Oracle, Portfólio TI">
+  <meta name="description"
+    content="Portfólio profissional de Bruno Rafael, Analista de TI com experiência em suporte corporativo, infraestrutura, ERP, cloud (AWS e Azure), automação e soluções B2B.">
+  <meta name="keywords"
+    content="Analista de TI, Suporte Técnico, Infraestrutura, ERP, AWS, Azure, Power Apps, Oracle, Portfólio TI">
   <meta name="author" content="Bruno Rafael">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta property="og:title" content="Bruno Rafael | Analista de TI • Suporte Corporativo • Cloud">
-  <meta property="og:description" content="Portfólio profissional com experiência em suporte técnico corporativo, infraestrutura, ERP, cloud (AWS e Azure), automação e soluções B2B.">
+  <meta property="og:description"
+    content="Portfólio profissional com experiência em suporte técnico corporativo, infraestrutura, ERP, cloud (AWS e Azure), automação e soluções B2B.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://brunorsimas.github.io">
   <meta property="og:image" content="https://brunorsimas.github.io/og-image.png">
@@ -16,16 +20,17 @@
   <meta property="og:image:alt" content="Bruno Rafael — Analista de TI, suporte corporativo e cloud">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bruno Rafael | Analista de TI">
-  <meta name="twitter:description" content="Portfólio de Analista de TI com experiência em cloud, infraestrutura e soluções corporativas.">
+  <meta name="twitter:description"
+    content="Portfólio de Analista de TI com experiência em cloud, infraestrutura e soluções corporativas.">
   <meta name="twitter:image" content="https://brunorsimas.github.io/og-image.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="canonical" href="https://brunorsimas.github.io/">
   <meta name="theme-color" content="#050714">
-  
+
   <title>Bruno Rafael | Analista de TI • Suporte Corporativo • Cloud</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="projects.css">
-  
+
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
@@ -201,17 +206,20 @@
   ]
   </script>
 </head>
+
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
   <!-- Camada decorativa de partículas -->
   <div id="particles-js"></div>
-  
+
   <!-- Sticky Navbar -->
   <nav class="sticky-navbar" id="stickyNavbar" aria-label="Navegação principal">
     <a href="index.html" class="sticky-navbar-logo" aria-label="Página inicial de Bruno Rafael">
-      <span class="sticky-navbar-name typewriter" data-typewriter-speed="45" data-typewriter-independent>&lt;&gt; Bruno Rafael De Mendonça Simas</span>
+      <span class="sticky-navbar-name typewriter" data-typewriter-speed="30" data-typewriter-independent>&lt;&gt; Bruno
+        Rafael De Mendonça Simas</span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"
+      aria-label="Abrir menu">
       <span></span><span></span><span></span>
     </button>
     <div class="sticky-nav-links" id="primary-navigation">
@@ -227,8 +235,8 @@
   <header>
     <div class="header-content">
       <div class="header-text">
-        <h1 id="page-title"><span class="typewriter" data-typewriter-speed="75">Projetos e Soluções</span></h1>
-        <p class="typewriter" data-typewriter-speed="18" data-typewriter-cursor="persistent">
+        <h1 id="page-title"><span class="typewriter" data-typewriter-speed="50">Projetos e Soluções</span></h1>
+        <p class="typewriter" data-typewriter-speed="10" data-typewriter-cursor="persistent">
           Profissional de Tecnologia da Informação com experiência em suporte técnico corporativo,
           infraestrutura, sistemas ERP e desenvolvimento de soluções internas. Atuação em ambientes
           B2B com foco em estabilidade operacional, automação de processos e melhoria contínua.
@@ -238,133 +246,275 @@
   </header>
 
   <main class="page-main" id="conteudo-principal" tabindex="-1">
-  <section id="projetos-section" aria-labelledby="page-title">
-    <div class="filter-buttons" role="group" aria-label="Filtrar projetos por tecnologia">
-      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Todos</button>
-      <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
-      <button type="button" class="filter-btn" data-filter="aws" aria-pressed="false">AWS</button>
-      <button type="button" class="filter-btn" data-filter="azure" aria-pressed="false">Azure</button>
-      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
-      <button type="button" class="filter-btn" data-filter="csharp" aria-pressed="false">C#</button>
-    </div>
-    <p id="filter-status" class="visually-hidden" aria-live="polite">9 projetos exibidos.</p>
-    
-    <div class="projects" id="projetos-container">
-      <div class="card" data-category="python aws">
-        <div class="project-image project-image--placeholder project-image--aws" aria-hidden="true"><strong>AWS</strong><span>OCR e automação</span></div>
-        <h3>AWS Textract</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Extrair texto de documentos e imagens sem transcrição manual.</dd></div>
-          <div><dt>Solução</dt><dd>Experimento em Python integrado ao AWS Textract para reconhecimento de texto.</dd></div>
-          <div><dt>Evidência</dt><dd>Código-fonte público para análise e reprodução técnica.</dd></div>
-        </dl>
-        <div class="tech">Python • AWS Textract • Automação</div>
-        <a href="https://github.com/Brunorsimas/AWSTEXTRACT" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
+    <section id="projetos-section" aria-labelledby="page-title">
+      <div class="filter-buttons" role="group" aria-label="Filtrar projetos por tecnologia">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+        <button type="button" class="filter-btn" data-filter="aws" aria-pressed="false">AWS</button>
+        <button type="button" class="filter-btn" data-filter="azure" aria-pressed="false">Azure</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter-btn" data-filter="csharp" aria-pressed="false">C#</button>
       </div>
-      <div class="card" data-category="python aws">
-        <div class="project-image project-image--placeholder project-image--aws" aria-hidden="true"><strong>AWS</strong><span>Visão computacional</span></div>
-        <h3>AWS Rekognition</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Analisar automaticamente o conteúdo de imagens.</dd></div>
-          <div><dt>Solução</dt><dd>Script Python com Boto3 e AWS Rekognition, usando imagens locais e credenciais configuradas.</dd></div>
-          <div><dt>Evidência</dt><dd>Pré-requisitos e código disponíveis no repositório público.</dd></div>
-        </dl>
-        <div class="tech">Python • AWS Rekognition • Visão Computacional</div>
-        <a href="https://github.com/Brunorsimas/AWS-Rekognition" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-      </div>
-      <div class="card" data-category="python azure">
-        <div class="project-image project-image--placeholder project-image--azure" aria-hidden="true"><strong>Azure</strong><span>Functions e APIs</span></div>
-        <h3>Integrações Azure</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Validar números de CPF por meio de uma interface HTTP.</dd></div>
-          <div><dt>Solução</dt><dd>Azure Function em Python com gatilho HTTP e estrutura de configuração reproduzível.</dd></div>
-          <div><dt>Evidência</dt><dd>Implementação enxuta publicada no GitHub.</dd></div>
-        </dl>
-        <div class="tech">Python • Azure Functions • HTTP</div>
-        <a href="https://github.com/Brunorsimas/Azure" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-      </div>
-      <div class="card" data-category="web">
-        <div class="project-image">
-          <img src="projetos/nutrisaude-optimized.jpg" srcset="projetos/nutrisaude-720.webp 720w, projetos/nutrisaude-1400.webp 1400w" sizes="(max-width: 768px) 90vw, 44vw" alt="Página inicial do site NutriSaúde" loading="lazy" decoding="async" width="1400" height="690">
-        </div>
-        <h3>NutriSaúde</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Apresentar serviços de nutrição de forma acolhedora e acessível em dispositivos móveis.</dd></div>
-          <div><dt>Solução</dt><dd>Landing page responsiva construída com HTML, CSS e Flexbox.</dd></div>
-          <div><dt>Resultado verificável</dt><dd>Aplicação publicada no Netlify e código-fonte disponível.</dd></div>
-        </dl>
-        <div class="tech">HTML • CSS • Responsive • SEO</div>
-        <a href="https://github.com/Brunorsimas/NutriSa-de" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-        <a href="https://nutrisaude-pti.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link project-link--demo">Abrir demonstração</a>
-      </div>
-      <div class="card" data-category="web">
-        <div class="project-image project-image--placeholder project-image--audio" aria-hidden="true"><strong>Áudio</strong><span>Produção com IA</span></div>
-        <h3>Projeto Podcast</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Produzir um episódio temático de podcast com roteiro, vozes, áudio e identidade visual.</dd></div>
-          <div><dt>Solução</dt><dd>Fluxo documentado com ferramentas de IA para roteiro e voz, além de edição no CapCut.</dd></div>
-          <div><dt>Evidência</dt><dd>Processo, ferramentas e materiais descritos no README público.</dd></div>
-        </dl>
-        <div class="tech">Roteiro • IA de voz • Edição de áudio • Design</div>
-        <a href="https://github.com/Brunorsimas/Projeto-Podcast" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-      </div>
-      <div class="card" data-category="web">
-        <div class="project-image project-image--placeholder project-image--web" aria-hidden="true"><strong>Web</strong><span>Experiência educacional</span></div>
-        <h3>Nikola Tesla</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Explicar o Sistema Mundial Sem Fio de Nikola Tesla de forma clara e envolvente.</dd></div>
-          <div><dt>Solução</dt><dd>Site educacional responsivo com conteúdo técnico, modais, áudio e animações.</dd></div>
-          <div><dt>Evidência</dt><dd>Documentação detalhada e implementação completa no repositório.</dd></div>
-        </dl>
-        <div class="tech">HTML • CSS • JavaScript • Design UX</div>
-        <a href="https://github.com/Brunorsimas/Nicolas-Tesla" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-      </div>
-      <div class="card" data-category="python">
-        <div class="project-image project-image--placeholder project-image--python" aria-hidden="true"><strong>Python</strong><span>Validação de dados</span></div>
-        <h3>Identificador de Bandeira de Cartão</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Verificar a validade matemática de um número de cartão e identificar sua bandeira.</dd></div>
-          <div><dt>Solução</dt><dd>Aplicação Python baseada no algoritmo de Luhn e em padrões de prefixos.</dd></div>
-          <div><dt>Evidência</dt><dd>Exemplos de execução, limitações e código documentados no repositório.</dd></div>
-        </dl>
-        <div class="tech">Python • Algoritmo de Luhn • Validação</div>
-        <a href="https://github.com/Brunorsimas/Teste-de-Banco.DIO" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-      </div>
-      <div class="card" data-category="web">
-        <div class="project-carousel" id="portfolio-demo" tabindex="0" role="region" aria-label="Demonstração visual do projeto Portfólio Empresarial" data-autoplay="true" data-autoplay-interval="3000">
-          <div class="carousel-container">
-            <img src="projetos/1inicioEgenharia-optimized.jpg" srcset="projetos/1inicioEgenharia-720.webp 720w, projetos/1inicioEgenharia-1400.webp 1400w" sizes="(max-width: 768px) 90vw, 44vw" alt="Portfólio Empresarial — página inicial" loading="lazy" decoding="async" width="1400" height="688" class="carousel-slide active">
-            <img src="projetos/2sistemaGestaoProjetos.jpg" alt="Portfólio Empresarial — sistema" loading="lazy" decoding="async" width="280" height="180" class="carousel-slide">
-            <img src="projetos/3deshboardPrint-optimized.jpg" srcset="projetos/3deshboardPrint-720.webp 720w, projetos/3deshboardPrint-1400.webp 1400w" sizes="(max-width: 768px) 90vw, 44vw" alt="Portfólio Empresarial — painel de indicadores" loading="lazy" decoding="async" width="1400" height="620" class="carousel-slide">
-            <img src="projetos/4gestaoDeProjetos-optimized.jpg" srcset="projetos/4gestaoDeProjetos-720.webp 720w, projetos/4gestaoDeProjetos-1400.webp 1400w" sizes="(max-width: 768px) 90vw, 44vw" alt="Portfólio Empresarial — gestão de projetos" loading="lazy" decoding="async" width="1400" height="684" class="carousel-slide">
-            <button type="button" class="carousel-control carousel-control--previous" aria-label="Imagem anterior">‹</button>
-            <button type="button" class="carousel-control carousel-control--next" aria-label="Próxima imagem">›</button>
+      <p id="filter-status" class="visually-hidden" aria-live="polite">9 projetos exibidos.</p>
+
+      <div class="projects" id="projetos-container">
+        <div class="card" data-category="python aws">
+          <div class="project-image project-image--placeholder project-image--aws" aria-hidden="true">
+            <strong>AWS</strong><span>OCR e automação</span>
           </div>
-          <p class="carousel-status" aria-live="polite">Imagem 1 de 4</p>
+          <h3>AWS Textract</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Extrair texto de documentos e imagens sem transcrição manual.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Experimento em Python integrado ao AWS Textract para reconhecimento de texto.</dd>
+            </div>
+            <div>
+              <dt>Evidência</dt>
+              <dd>Código-fonte público para análise e reprodução técnica.</dd>
+            </div>
+          </dl>
+          <div class="tech">Python • AWS Textract • Automação</div>
+          <a href="https://github.com/Brunorsimas/AWSTEXTRACT" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
         </div>
-        <h3>Portfólio Empresarial</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Demonstrar soluções digitais para comunicação e gestão no setor de construção civil.</dd></div>
-          <div><dt>Solução</dt><dd>Conjunto de protótipos: site institucional, painel de obras e sistema de gestão de projetos.</dd></div>
-          <div><dt>Resultado verificável</dt><dd>Capturas funcionais, documentação e código-fonte disponíveis neste portfólio e no GitHub.</dd></div>
-        </dl>
-        <div class="tech">HTML • CSS • JavaScript • Dashboard • Gestão</div>
-        <a href="https://github.com/Brunorsimas/Portfolio-Empresarial" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-        <a href="https://engenharia-mvp.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link project-link--demo">Visualizar MVP online</a>
+        <div class="card" data-category="python aws">
+          <div class="project-image project-image--placeholder project-image--aws" aria-hidden="true">
+            <strong>AWS</strong><span>Visão computacional</span>
+          </div>
+          <h3>AWS Rekognition</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Analisar automaticamente o conteúdo de imagens.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Script Python com Boto3 e AWS Rekognition, usando imagens locais e credenciais configuradas.</dd>
+            </div>
+            <div>
+              <dt>Evidência</dt>
+              <dd>Pré-requisitos e código disponíveis no repositório público.</dd>
+            </div>
+          </dl>
+          <div class="tech">Python • AWS Rekognition • Visão Computacional</div>
+          <a href="https://github.com/Brunorsimas/AWS-Rekognition" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+        </div>
+        <div class="card" data-category="python azure">
+          <div class="project-image project-image--placeholder project-image--azure" aria-hidden="true">
+            <strong>Azure</strong><span>Functions e APIs</span>
+          </div>
+          <h3>Integrações Azure</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Validar números de CPF por meio de uma interface HTTP.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Azure Function em Python com gatilho HTTP e estrutura de configuração reproduzível.</dd>
+            </div>
+            <div>
+              <dt>Evidência</dt>
+              <dd>Implementação enxuta publicada no GitHub.</dd>
+            </div>
+          </dl>
+          <div class="tech">Python • Azure Functions • HTTP</div>
+          <a href="https://github.com/Brunorsimas/Azure" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+        </div>
+        <div class="card" data-category="web">
+          <div class="project-image">
+            <img src="projetos/nutrisaude-optimized.jpg"
+              srcset="projetos/nutrisaude-720.webp 720w, projetos/nutrisaude-1400.webp 1400w"
+              sizes="(max-width: 768px) 90vw, 44vw" alt="Página inicial do site NutriSaúde" loading="lazy"
+              decoding="async" width="1400" height="690">
+          </div>
+          <h3>NutriSaúde</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Apresentar serviços de nutrição de forma acolhedora e acessível em dispositivos móveis.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Landing page responsiva construída com HTML, CSS e Flexbox.</dd>
+            </div>
+            <div>
+              <dt>Resultado verificável</dt>
+              <dd>Aplicação publicada no Netlify e código-fonte disponível.</dd>
+            </div>
+          </dl>
+          <div class="tech">HTML • CSS • Responsive • SEO</div>
+          <a href="https://github.com/Brunorsimas/NutriSa-de" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+          <a href="https://nutrisaude-pti.netlify.app/" target="_blank" rel="noopener noreferrer"
+            class="project-link project-link--demo">Abrir demonstração</a>
+        </div>
+        <div class="card" data-category="web">
+          <div class="project-image project-image--placeholder project-image--audio" aria-hidden="true">
+            <strong>Áudio</strong><span>Produção com IA</span>
+          </div>
+          <h3>Projeto Podcast</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Produzir um episódio temático de podcast com roteiro, vozes, áudio e identidade visual.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Fluxo documentado com ferramentas de IA para roteiro e voz, além de edição no CapCut.</dd>
+            </div>
+            <div>
+              <dt>Evidência</dt>
+              <dd>Processo, ferramentas e materiais descritos no README público.</dd>
+            </div>
+          </dl>
+          <div class="tech">Roteiro • IA de voz • Edição de áudio • Design</div>
+          <a href="https://github.com/Brunorsimas/Projeto-Podcast" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+        </div>
+        <div class="card" data-category="web">
+          <div class="project-image project-image--placeholder project-image--web" aria-hidden="true">
+            <strong>Web</strong><span>Experiência educacional</span>
+          </div>
+          <h3>Nikola Tesla</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Explicar o Sistema Mundial Sem Fio de Nikola Tesla de forma clara e envolvente.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Site educacional responsivo com conteúdo técnico, modais, áudio e animações.</dd>
+            </div>
+            <div>
+              <dt>Evidência</dt>
+              <dd>Documentação detalhada e implementação completa no repositório.</dd>
+            </div>
+          </dl>
+          <div class="tech">HTML • CSS • JavaScript • Design UX</div>
+          <a href="https://github.com/Brunorsimas/Nicolas-Tesla" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+        </div>
+        <div class="card" data-category="python">
+          <div class="project-image project-image--placeholder project-image--python" aria-hidden="true">
+            <strong>Python</strong><span>Validação de dados</span>
+          </div>
+          <h3>Identificador de Bandeira de Cartão</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Verificar a validade matemática de um número de cartão e identificar sua bandeira.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Aplicação Python baseada no algoritmo de Luhn e em padrões de prefixos.</dd>
+            </div>
+            <div>
+              <dt>Evidência</dt>
+              <dd>Exemplos de execução, limitações e código documentados no repositório.</dd>
+            </div>
+          </dl>
+          <div class="tech">Python • Algoritmo de Luhn • Validação</div>
+          <a href="https://github.com/Brunorsimas/Teste-de-Banco.DIO" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+        </div>
+        <div class="card" data-category="web">
+          <div class="project-carousel" id="portfolio-demo" tabindex="0" role="region"
+            aria-label="Demonstração visual do projeto Portfólio Empresarial" data-autoplay="true"
+            data-autoplay-interval="3000">
+            <div class="carousel-container">
+              <img src="projetos/1inicioEgenharia-optimized.jpg"
+                srcset="projetos/1inicioEgenharia-720.webp 720w, projetos/1inicioEgenharia-1400.webp 1400w"
+                sizes="(max-width: 768px) 90vw, 44vw" alt="Portfólio Empresarial — página inicial" loading="lazy"
+                decoding="async" width="1400" height="688" class="carousel-slide active">
+              <img src="projetos/2sistemaGestaoProjetos.jpg" alt="Portfólio Empresarial — sistema" loading="lazy"
+                decoding="async" width="280" height="180" class="carousel-slide">
+              <img src="projetos/3deshboardPrint-optimized.jpg"
+                srcset="projetos/3deshboardPrint-720.webp 720w, projetos/3deshboardPrint-1400.webp 1400w"
+                sizes="(max-width: 768px) 90vw, 44vw" alt="Portfólio Empresarial — painel de indicadores" loading="lazy"
+                decoding="async" width="1400" height="620" class="carousel-slide">
+              <img src="projetos/4gestaoDeProjetos-optimized.jpg"
+                srcset="projetos/4gestaoDeProjetos-720.webp 720w, projetos/4gestaoDeProjetos-1400.webp 1400w"
+                sizes="(max-width: 768px) 90vw, 44vw" alt="Portfólio Empresarial — gestão de projetos" loading="lazy"
+                decoding="async" width="1400" height="684" class="carousel-slide">
+              <button type="button" class="carousel-control carousel-control--previous"
+                aria-label="Imagem anterior">‹</button>
+              <button type="button" class="carousel-control carousel-control--next"
+                aria-label="Próxima imagem">›</button>
+            </div>
+            <p class="carousel-status" aria-live="polite">Imagem 1 de 4</p>
+          </div>
+          <h3>Portfólio Empresarial</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Demonstrar soluções digitais para comunicação e gestão no setor de construção civil.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Conjunto de protótipos: site institucional, painel de obras e sistema de gestão de projetos.</dd>
+            </div>
+            <div>
+              <dt>Resultado verificável</dt>
+              <dd>Capturas funcionais, documentação e código-fonte disponíveis neste portfólio e no GitHub.</dd>
+            </div>
+          </dl>
+          <div class="tech">HTML • CSS • JavaScript • Dashboard • Gestão</div>
+          <a href="https://github.com/Brunorsimas/Portfolio-Empresarial" target="_blank" rel="noopener noreferrer"
+            class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+          <a href="https://engenharia-mvp.netlify.app/" target="_blank" rel="noopener noreferrer"
+            class="project-link project-link--demo">Visualizar MVP online</a>
+        </div>
+        <div class="card" data-category="csharp">
+          <div class="project-image project-image--placeholder project-image--dotnet" aria-hidden="true">
+            <strong>C#</strong><span>Fundamentos .NET</span>
+          </div>
+          <h3>Trilha .NET Fundamentos</h3>
+          <dl class="case-study">
+            <div>
+              <dt>Problema</dt>
+              <dd>Gerenciar entrada, saída, cobrança e listagem de veículos em um estacionamento.</dd>
+            </div>
+            <div>
+              <dt>Solução</dt>
+              <dd>Aplicação de console em C# desenvolvida no desafio de fundamentos .NET da DIO.</dd>
+            </div>
+            <div>
+              <dt>Evidência</dt>
+              <dd>Requisitos, diagrama de classe e solução publicados no repositório.</dd>
+            </div>
+          </dl>
+          <div class="tech">C# • .NET • Orientação a objetos • Console</div>
+          <a href="https://github.com/Brunorsimas/trilha-net-fundamentos-desafio" target="_blank"
+            rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor" aria-hidden="true">
+              <use href="icons.svg#icon-code"></use>
+            </svg> Ver no GitHub</a>
+        </div>
       </div>
-      <div class="card" data-category="csharp">
-        <div class="project-image project-image--placeholder project-image--dotnet" aria-hidden="true"><strong>C#</strong><span>Fundamentos .NET</span></div>
-        <h3>Trilha .NET Fundamentos</h3>
-        <dl class="case-study">
-          <div><dt>Problema</dt><dd>Gerenciar entrada, saída, cobrança e listagem de veículos em um estacionamento.</dd></div>
-          <div><dt>Solução</dt><dd>Aplicação de console em C# desenvolvida no desafio de fundamentos .NET da DIO.</dd></div>
-          <div><dt>Evidência</dt><dd>Requisitos, diagrama de classe e solução publicados no repositório.</dd></div>
-        </dl>
-        <div class="tech">C# • .NET • Orientação a objetos • Console</div>
-        <a href="https://github.com/Brunorsimas/trilha-net-fundamentos-desafio" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> Ver no GitHub</a>
-      </div>
-    </div>
-  </section>
+    </section>
   </main>
 
   <footer>
@@ -374,8 +524,14 @@
       <span>Paulista - PE</span>
     </div>
     <div>
-      <a href="https://github.com/Brunorsimas"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> GitHub</a><br>
-      <a href="https://www.linkedin.com/in/bruno-rafael-95b781186/"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="icons.svg#icon-code"></use></svg> LinkedIn</a>
+      <a href="https://github.com/Brunorsimas"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"
+          aria-hidden="true">
+          <use href="icons.svg#icon-github"></use>
+        </svg> GitHub</a><br>
+      <a href="https://www.linkedin.com/in/bruno-rafael-95b781186/"><svg width="16" height="16" viewBox="0 0 24 24"
+          fill="currentColor" aria-hidden="true">
+          <use href="icons.svg#icon-linkedin"></use>
+        </svg> LinkedIn</a>
     </div>
     <div>
       <strong>Sobre</strong><br>
@@ -385,4 +541,5 @@
   </footer>
   <script src="site.js" defer></script>
 </body>
+
 </html>
